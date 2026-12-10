@@ -13,3 +13,7 @@ repository-code: "https://github.com/BenFrohman/Clay-"
 version: "1.4.0"
 license: Apache-2.0
 date-released: "2026-11-09"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23653012
+    description: 'Zenodo concept DOI (all versions): A Kernel-Checked Spatial Bridge for Vortex-Line Comparison: Lean 4 Formalization of the Deng–Hou–Yu Spatial Identity for Smooth Periodic Navier–Stokes Fields'
