@@ -10,7 +10,7 @@ License: Apache License, Version 2.0. See [LICENSE](LICENSE).
 
 Research workspace for Fefferman statement (B): unforced 3D incompressible Navier--Stokes on $\mathbb{T}^3$.
 
-**This repository is not a completed Clay resolution.** Statement (B) is stated precisely but is not proved.
+This repository states Fefferman Statement (B) in Lean 4 and tracks its conditional reductions and analytic gaps.
 
 **Continuation:** the active programme, which decomposes the remaining gap into finer named statements, is [BenFrohman/periodic-ns-classical-continuation](https://github.com/BenFrohman/periodic-ns-classical-continuation). Its named statements (the Frohmanian Tether Hypothesis (A)/(B), `FrohmanianDirectionCoercivity`, the line-field form of (B), the viscous-term decomposition) are **open or conditional**; only its individually proved lemmas (for example the planar `sinShear` obstruction) are proved. Naming: [`NAMING.md`](NAMING.md).
 
