@@ -104,7 +104,8 @@ jobs:
                   print(f"built with lake: {m}")
                   continue
               rel = files[m]
-              out = pathlib.Path(".lake/build/lib/lean") / rel.with_suffix(".olean")
+              libdir = next((d for d in (".lake/build/lib/lean", ".lake/build/lib", "build/lib") if pathlib.Path(d).is_dir()), ".lake/build/lib/lean")
+              out = pathlib.Path(libdir) / rel.with_suffix(".olean")
               out.parent.mkdir(parents=True, exist_ok=True)
               r = subprocess.run(["lake", "env", "lean", "-o", str(out), str(rel)])
               if r.returncode != 0:
