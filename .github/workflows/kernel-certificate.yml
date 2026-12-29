@@ -118,7 +118,7 @@ jobs:
             echo "=== stock replay $m ===" | tee -a cert-out/lean4checker-stock.txt
             check "$m" 2>&1 | tee -a cert-out/lean4checker-stock.txt
           done < cert-out/source-modules.txt
-          python3 ../ci/lean_replay_coverage.py . cert-out/lean4checker-stock.txt | tee cert-out/replay-coverage.txt
+          python3 ci/lean_replay_coverage.py . cert-out/lean4checker-stock.txt | tee cert-out/replay-coverage.txt
 
       - name: Collect lake-manifest provenance into cert-out
         if: always()
